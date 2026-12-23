@@ -1,0 +1,279 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Esme R. Doula | Birth · Parto</title>
+<meta name="description" content="Esme Rios, bilingual English and Spanish birth doula serving Marion, Polk and Yamhill counties in Oregon.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Allura&family=Josefin+Sans:wght@300;400;600;700&display=swap">
+<style>
+:root{color-scheme:light;
+--bg:#FFFFFF;--ink:#26291F;--soft:#585D50;
+--sage:#3F4F38;--olive:#66753A;--leaf:#8A9A6B;
+--mist:#F4F6EF;--line:#E2E7D8;--terra:#B4694C;
+}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:76px;background:var(--bg)}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+body{margin:0;background:var(--bg);color:var(--ink);font:400 18px/1.6 'Josefin Sans',system-ui,sans-serif;overflow-x:clip}
+body[data-lang=en] [lang=es],body[data-lang=es] [lang=en]{display:none}
+h1,h2,h3{margin:0;color:var(--sage)}
+h1,h2{font-family:Allura,cursive;font-weight:400;line-height:1.05;color:var(--terra);-webkit-text-stroke:.025em var(--terra)}
+h1{font-size:clamp(44px,6.4vw,68px)}
+h2{font-size:clamp(42px,5.6vw,58px);margin-bottom:10px}
+h2.hi{text-align:center;text-wrap:balance;margin-bottom:18px}
+.nw{white-space:nowrap}
+h3{font-family:'Josefin Sans',sans-serif;font-weight:600;font-size:21px;line-height:1.2}
+p{margin:0 0 12px;max-width:62ch}
+a{color:inherit}
+.band{padding-block:clamp(44px,6vw,88px);padding-inline:max(5vw,16px)}
+.wrap{max-width:1120px;margin-inline:auto}
+.alt{background:var(--mist)}
+button:focus-visible,a:focus-visible{outline:3px solid var(--olive);outline-offset:3px}
+
+/* logo */
+.logo{display:flex;align-items:center;gap:var(--g,18px)}
+.logo svg{width:var(--s,44px);height:var(--s,44px);flex:none}
+.logo .bar{width:1.5px;align-self:stretch;background:#D9CBA9}
+.logo .nm{display:flex;flex-direction:column;align-items:center;line-height:1}
+.logo .es{font-family:'Josefin Sans',sans-serif;font-size:var(--f,22px);letter-spacing:.02em;color:var(--sage)}
+.logo .dl{font-family:Allura,cursive;font-size:calc(var(--f,22px)*1.1);color:var(--terra);-webkit-text-stroke:calc(var(--f,22px)*.02) var(--terra);line-height:.9}
+.logo .bp{font:600 calc(var(--f,22px)*.17)/1.4 'Josefin Sans',sans-serif;letter-spacing:.22em;text-transform:uppercase;color:#6B5530;margin-top:4px}
+
+/* nav */
+header{position:sticky;top:0;z-index:5;background:rgba(255,255,255,.94);backdrop-filter:blur(6px);border-bottom:1px solid var(--line)}
+header .wrap{display:flex;align-items:center;gap:18px;padding:10px max(5vw,16px);flex-wrap:wrap}
+header .logo{--s:36px;--f:19px;--g:10px;text-decoration:none}
+header .logo .bar,header .logo .bp{display:none}
+nav{display:flex;gap:22px;margin-left:auto;flex-wrap:wrap}
+nav a{text-decoration:none;font-size:15px;color:var(--soft)}
+nav a:hover{color:var(--sage)}
+.lang{display:flex;border:1.5px solid var(--sage);border-radius:999px;overflow:hidden}
+.lang button{font:600 14px 'Josefin Sans',sans-serif;border:0;background:#fff;color:var(--sage);min-width:48px;min-height:40px;cursor:pointer}
+.lang button[aria-pressed=true]{background:var(--sage);color:#fff}
+@media(max-width:760px){nav{display:none}.lang{margin-left:auto}}
+
+/* hero */
+.hero{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:clamp(24px,5vw,64px);align-items:center}
+.hero p.lead{font-size:19px;color:var(--soft);margin:18px 0 26px}
+.cta{display:flex;gap:12px;flex-wrap:wrap}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:50px;padding:0 24px;border-radius:999px;font-weight:600;text-decoration:none;border:2px solid var(--sage)}
+.btn.main{background:var(--sage);color:#fff}
+.btn.main:hover{background:var(--olive);border-color:var(--olive)}
+.btn.line{color:var(--sage);background:#fff}
+.tags{display:flex;gap:8px;flex-wrap:wrap;margin:24px 0 0;padding:0;list-style:none}
+.tags li{font-size:14px;padding:6px 14px;border-radius:999px;border:1px solid var(--line);color:var(--olive);background:#fff}
+.mark{background:var(--mist);border:1px solid var(--line);border-radius:28px;min-height:clamp(260px,34vw,400px);display:grid;place-items:center;padding:32px 20px}
+.mark .logo{--s:clamp(84px,10vw,132px);--f:clamp(40px,5vw,64px);--g:clamp(16px,2.4vw,28px)}
+@media(max-width:780px){.hero{grid-template-columns:1fr}.mark{order:-1;min-height:220px}}
+
+/* about */
+.about .wrap{display:grid;grid-template-columns:minmax(0,280px) minmax(0,1fr);gap:clamp(24px,5vw,64px);align-items:start}
+.photo{display:block;width:100%;height:auto;aspect-ratio:4/5;object-fit:cover;border-radius:24px;border:1px solid var(--line)}
+.creds{list-style:none;padding:0;margin:20px 0 0;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,240px),1fr));gap:10px}
+.creds li{background:#fff;border-radius:14px;padding:12px 16px;font-size:15px;border:1px solid var(--line)}
+.creds b{display:block;color:var(--sage)}
+@media(max-width:660px){.about .wrap{grid-template-columns:1fr}.photo{max-width:230px;margin-inline:auto}}
+
+/* cards */
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,220px),1fr));gap:16px;margin-top:24px}
+.card{background:#fff;border:1px solid var(--line);border-radius:18px;padding:22px}
+.card svg{width:32px;height:32px;margin-bottom:10px}
+.card p{font-size:15px;color:var(--soft);margin:6px 0 0}
+.note{font-size:15px;color:var(--soft);margin-top:20px}
+
+/* included */
+.pk{display:grid;grid-template-columns:minmax(0,1.4fr) minmax(0,1fr);gap:18px;margin-top:24px}
+.pack{background:#fff;border:1px solid var(--line);border-radius:22px;padding:26px}
+.pack.star{border:2px solid var(--leaf)}
+.pack ul{list-style:none;padding:0;margin:14px 0 0}
+.pack li{padding:8px 0 8px 30px;border-bottom:1px solid var(--line);position:relative}
+.pack li:last-child{border-bottom:0}
+.pack li::before{content:"";position:absolute;left:4px;top:15px;width:12px;height:12px;border-radius:12px 0;background:var(--leaf)}
+.cover{margin-top:18px;background:#fff;border:1px solid var(--line);border-radius:18px;padding:18px 20px;display:flex;gap:14px;align-items:flex-start}
+.cover svg{flex:none;width:28px;height:28px;margin-top:2px}
+@media(max-width:700px){.pk{grid-template-columns:1fr}}
+
+/* steps */
+.steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,210px),1fr));gap:20px;margin-top:24px}
+.step{border-top:2px solid var(--leaf);padding-top:14px}
+.step .n{font-family:Allura,cursive;font-size:44px;line-height:.9;color:var(--olive);margin-bottom:4px}
+.step p{font-size:15px;color:var(--soft);margin-top:6px}
+
+/* contact */
+.contact{background:var(--sage);color:#fff}
+.contact h2{color:#fff;-webkit-text-stroke:.025em #fff}
+.contact p{color:#E4EADB}
+.ways{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,230px),1fr));gap:14px;margin-top:24px}
+.way{background:#fff;border-radius:18px;padding:18px 20px;color:var(--ink);text-decoration:none;display:block}
+.way span.k{display:block;font-size:14px;color:var(--olive);font-weight:600}
+.way span.v{display:block;font-size:19px;font-weight:600;margin-top:4px;overflow-wrap:anywhere;color:var(--sage)}
+footer{background:#fff;color:var(--soft);font-size:14px;border-top:1px solid var(--line)}
+footer .wrap{display:flex;gap:16px;align-items:center;justify-content:space-between;flex-wrap:wrap}
+footer .logo{--s:30px;--f:16px;--g:10px}
+footer .logo .bp{display:none}
+</style>
+</head>
+<body data-lang="en">
+
+<header>
+ <div class="wrap">
+  <a class="logo" href="#top" aria-label="Esme R. doula"><svg viewBox="0 0 96 96" fill="none" aria-hidden="true"><g stroke-linecap="round" stroke-linejoin="round" stroke-width="4"><path d="M48 84 L48 20" stroke="#3F4F38"/><path d="M48 62 C36 60 28 50 28 38 C40 40 48 50 48 62Z" stroke="#3F4F38"/><path d="M48 46 C60 44 68 34 68 22 C56 24 48 34 48 46Z" stroke="#B4694C"/></g></svg><span class="bar"></span><span class="nm"><span class="es">ESME<span style="margin-left:.22em">R.</span></span><span class="dl">doula</span><span class="bp">Birth · Parto</span></span></a>
+  <nav aria-label="Sections">
+   <a href="#about"><span lang="en">About</span><span lang="es">Sobre mí</span></a>
+   <a href="#doula"><span lang="en">What a doula does</span><span lang="es">Qué hace una doula</span></a>
+   <a href="#packages"><span lang="en">Services</span><span lang="es">Servicios</span></a>
+   <a href="#contact"><span lang="en">Contact</span><span lang="es">Contacto</span></a>
+  </nav>
+  <div class="lang" role="group" aria-label="Language / Idioma">
+   <button id="b-en" type="button" aria-pressed="true">EN</button>
+   <button id="b-es" type="button" aria-pressed="false">ES</button>
+  </div>
+ </div>
+</header>
+
+<main id="top">
+<section class="band">
+ <div class="wrap hero">
+  <div>
+   <h1><span lang="en">Hi, I'm Esme. I'm a birth doula, and I speak English and Spanish.</span><span lang="es">Hola, soy Esme. Soy doula de parto y hablo español e inglés.</span></h1>
+   <p class="lead"><span lang="en">I help families in Marion, Polk and Yamhill counties get ready for birth, and I stay with you through labor and the first weeks home.</span><span lang="es">Ayudo a familias de los condados de Marion, Polk y Yamhill a prepararse para el parto, y te acompaño en el trabajo de parto y en las primeras semanas en casa.</span></p>
+   <div class="cta">
+    <a class="btn main" href="#contact"><span lang="en">Book a free consult</span><span lang="es">Agenda una consulta gratis</span></a>
+    <a class="btn line" href="#packages"><span lang="en">What's included</span><span lang="es">Qué incluye</span></a>
+   </div>
+   <ul class="tags">
+    <li><span lang="en">English &amp; Español</span><span lang="es">Español e inglés</span></li>
+    <li><span lang="en">Certified in Oregon</span><span lang="es">Certificada en Oregon</span></li>
+    <li><span lang="en">Close to home</span><span lang="es">Cerca de ti</span></li>
+   </ul>
+  </div>
+  <div class="mark" role="img" aria-label="Esme R. doula logo"><div class="logo"><svg viewBox="0 0 96 96" fill="none" aria-hidden="true"><g stroke-linecap="round" stroke-linejoin="round" stroke-width="4"><path d="M48 84 L48 20" stroke="#3F4F38"/><path d="M48 62 C36 60 28 50 28 38 C40 40 48 50 48 62Z" stroke="#3F4F38"/><path d="M48 46 C60 44 68 34 68 22 C56 24 48 34 48 46Z" stroke="#B4694C"/></g></svg><span class="bar"></span><span class="nm"><span class="es">ESME<span style="margin-left:.22em">R.</span></span><span class="dl">doula</span><span class="bp">Birth · Parto</span></span></div></div>
+ </div>
+</section>
+
+<section class="band about alt" id="about">
+ <div class="wrap">
+  <img class="photo" src="esme.jpg" width="400" height="500" alt="Esmeralda &quot;Esme&quot; Rios, smiling in a green field">
+  <div>
+   <h2 class="hi"><span lang="en">Hi, I'm Esmeralda <span class="nw">"Esme" Rios</span></span><span lang="es">Hola, soy Esmeralda <span class="nw">"Esme" Rios</span></span></h2>
+   <p lang="en">Giving birth to my own kids was the most beautiful experience of my life, and I would be honored to be there for yours. I'm a mom, I grew up speaking Spanish, and I've spent more than 10 years as a Community Health Worker helping families in our area. I want you to feel heard, cared for and ready to speak up for what you need.</p>
+   <p lang="es">Dar a luz a mis hijos fue la experiencia más hermosa de mi vida, y sería un honor acompañarte en la tuya. Soy mamá, el español es mi primer idioma y llevo más de 10 años como Trabajadora Comunitaria de Salud ayudando a familias de nuestra zona. Quiero que te sientas escuchada, cuidada y lista para pedir lo que necesitas.</p>
+   <ul class="creds">
+    <li><b><span lang="en">Certified birth doula</span><span lang="es">Doula de parto certificada</span></b><span lang="en">Oregon Traditional Health Worker</span><span lang="es">Trabajadora Tradicional de Salud de Oregon</span></li>
+    <li><b><span lang="en">Doula training</span><span lang="es">Capacitación de doula</span></b><span lang="en">40 hours, Mother Tree Birth (DONA-approved)</span><span lang="es">40 horas, Mother Tree Birth (aprobada por DONA)</span></li>
+    <li><b><span lang="en">First aid and CPR</span><span lang="es">Primeros auxilios y RCP</span></b><span lang="en">Adult and pediatric, Red Cross</span><span lang="es">Adultos y pediátrico, Cruz Roja</span></li>
+    <li><b><span lang="en">Community Health Worker</span><span lang="es">Trabajadora Comunitaria de Salud</span></b><span lang="en">10+ years helping families get care</span><span lang="es">Más de 10 años ayudando a familias</span></li>
+   </ul>
+  </div>
+ </div>
+</section>
+
+<section class="band" id="doula">
+ <div class="wrap">
+  <h2><span lang="en">What a birth doula does</span><span lang="es">Qué hace una doula de parto</span></h2>
+  <p><span lang="en">I'm there for you before, during and after birth. Here's what that looks like.</span><span lang="es">Estoy contigo antes, durante y después del parto. Así es como te ayudo.</span></p>
+  <div class="grid" id="what"></div>
+  <p class="note"><span lang="en">I don't give medical care. Your doctor or midwife does that, and I support you and your partner alongside them.</span><span lang="es">Yo no doy atención médica. Eso lo hace tu doctor o partera, y yo te apoyo a ti y a tu pareja junto a ellos.</span></p>
+ </div>
+</section>
+
+<section class="band alt" id="packages">
+ <div class="wrap">
+  <h2><span lang="en">What's included</span><span lang="es">Qué incluye</span></h2>
+  <div class="pk">
+   <div class="pack star">
+    <h3><span lang="en">Birth support</span><span lang="es">Acompañamiento de parto</span></h3>
+    <ul>
+     <li><span lang="en">A free first visit to get to know each other</span><span lang="es">Una primera visita gratis para conocernos</span></li>
+     <li><span lang="en">Prenatal visits at your home</span><span lang="es">Visitas prenatales en tu casa</span></li>
+     <li><span lang="en">Help writing your birth plan</span><span lang="es">Ayuda para escribir tu plan de parto</span></li>
+     <li><span lang="en">I'm on call for you as your due date gets close</span><span lang="es">Estoy disponible para ti cuando se acerca tu fecha</span></li>
+     <li><span lang="en">I stay with you through labor and birth</span><span lang="es">Me quedo contigo durante el trabajo de parto y el parto</span></li>
+     <li><span lang="en">Visits after the baby comes</span><span lang="es">Visitas después de que nace tu bebé</span></li>
+    </ul>
+   </div>
+   <div class="pack">
+    <h3><span lang="en">Need more help?</span><span lang="es">¿Necesitas más apoyo?</span></h3>
+    <p style="margin-top:12px"><span lang="en">Some families want extra visits before or after birth. Tell me what you need, and we'll plan it together.</span><span lang="es">Algunas familias quieren visitas extra antes o después del parto. Dime lo que necesitas y lo planeamos juntas.</span></p>
+   </div>
+  </div>
+  <div class="cover">
+   <svg viewBox="0 0 32 32" fill="none" aria-hidden="true"><path d="M16 3 L27 7 V15 C27 22 22 27 16 29 C10 27 5 22 5 15 V7Z" stroke="var(--sage)" stroke-width="2.4" stroke-linejoin="round"/><path d="M11 16 L15 20 L22 12" stroke="var(--olive)" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg>
+   <p style="margin:0"><span lang="en">Have OHP or other insurance? Ask me if your plan covers doula care.</span><span lang="es">¿Tienes OHP u otro seguro? Pregúntame si tu plan cubre los servicios de doula.</span></p>
+  </div>
+ </div>
+</section>
+
+<section class="band" id="how">
+ <div class="wrap">
+  <h2><span lang="en">How it works</span><span lang="es">Cómo funciona</span></h2>
+  <div class="steps" id="steps"></div>
+ </div>
+</section>
+
+<section class="band contact" id="contact">
+ <div class="wrap">
+  <h2><span lang="en">Book your free consult</span><span lang="es">Agenda tu consulta gratis</span></h2>
+  <p><span lang="en">Call, text or email me, in English or Spanish. The first visit is free.</span><span lang="es">Llámame, mándame un mensaje o escríbeme, en español o en inglés. La primera visita es gratis.</span></p>
+  <div class="ways">
+   <a class="way" href="tel:+15038910200"><span class="k"><span lang="en">Call or text</span><span lang="es">Llamada o mensaje</span></span><span class="v">(503) 891-0200</span></a>
+   <a class="way" href="mailto:esmerios.doula@gmail.com"><span class="k"><span lang="en">Email</span><span lang="es">Correo</span></span><span class="v">esmerios.doula@gmail.com</span></a>
+   <div class="way"><span class="k"><span lang="en">Serving</span><span lang="es">Atiendo en</span></span><span class="v"><span lang="en">Marion, Polk &amp; Yamhill counties</span><span lang="es">Condados de Marion, Polk y Yamhill</span></span></div>
+  </div>
+ </div>
+</section>
+</main>
+
+<footer class="band" style="padding-block:24px">
+ <div class="wrap">
+  <div class="logo"><svg viewBox="0 0 96 96" fill="none" aria-hidden="true"><g stroke-linecap="round" stroke-linejoin="round" stroke-width="4"><path d="M48 84 L48 20" stroke="#3F4F38"/><path d="M48 62 C36 60 28 50 28 38 C40 40 48 50 48 62Z" stroke="#3F4F38"/><path d="M48 46 C60 44 68 34 68 22 C56 24 48 34 48 46Z" stroke="#B4694C"/></g></svg><span class="bar"></span><span class="nm"><span class="es">ESME<span style="margin-left:.22em">R.</span></span><span class="dl">doula</span><span class="bp">Birth · Parto</span></span></div>
+  <span>© 2027 Esme R. Doula · Marion, Polk &amp; Yamhill counties</span>
+ </div>
+</footer>
+
+<script>
+{
+const ico = {
+ heart:'<svg viewBox="0 0 34 34" fill="none"><path d="M17 28 C8 21 4 16 4 11 C4 7 7 5 10 5 C13 5 15 7 17 9 C19 7 21 5 24 5 C27 5 30 7 30 11 C30 16 26 21 17 28Z" stroke="var(--olive)" stroke-width="2.4" stroke-linejoin="round"/></svg>',
+ hands:'<svg viewBox="0 0 34 34" fill="none"><path d="M6 20 C10 16 14 15 17 17 C20 15 24 16 28 20" stroke="var(--sage)" stroke-width="2.4" stroke-linecap="round"/><path d="M8 25 C12 22 22 22 26 25" stroke="var(--olive)" stroke-width="2.4" stroke-linecap="round"/><circle cx="17" cy="9" r="4" stroke="var(--sage)" stroke-width="2.4"/></svg>',
+ book:'<svg viewBox="0 0 34 34" fill="none"><path d="M5 7 C10 6 14 7 17 9 C20 7 24 6 29 7 V27 C24 26 20 27 17 29 C14 27 10 26 5 27Z" stroke="var(--sage)" stroke-width="2.4" stroke-linejoin="round"/><path d="M17 9 V29" stroke="var(--olive)" stroke-width="2.4"/></svg>',
+ voice:'<svg viewBox="0 0 34 34" fill="none"><path d="M5 9 C5 6 7 5 10 5 H24 C27 5 29 6 29 9 V19 C29 22 27 23 24 23 H14 L8 28 V23 C6 23 5 22 5 19Z" stroke="var(--sage)" stroke-width="2.4" stroke-linejoin="round"/><path d="M11 13 H23 M11 17 H19" stroke="var(--olive)" stroke-width="2.4" stroke-linecap="round"/></svg>',
+ home:'<svg viewBox="0 0 34 34" fill="none"><path d="M5 16 L17 6 L29 16 V28 H5Z" stroke="var(--sage)" stroke-width="2.4" stroke-linejoin="round"/><path d="M17 25 C12 21 12 17 15 16 C16 16 17 17 17 18 C17 17 18 16 19 16 C22 17 22 21 17 25Z" stroke="var(--olive)" stroke-width="2"/></svg>'
+};
+const what = [
+ ['heart','Someone in your corner','Alguien de tu lado','I listen, I encourage you, and I help you stay calm.','Te escucho, te animo y te ayudo a mantener la calma.'],
+ ['hands','Comfort in labor','Comodidad en el parto','Breathing, positions, massage and pressure to help with the pain.','Respiración, posiciones, masaje y presión para ayudarte con el dolor.'],
+ ['book','Answers to your questions','Respuestas a tus preguntas','I explain your options in plain words, in English or Spanish.','Te explico tus opciones con palabras sencillas, en español o en inglés.'],
+ ['voice','Help speaking up','Ayuda para hablar','I help you share your birth plan and ask your care team questions.','Te ayudo a compartir tu plan de parto y a hacer preguntas a tu equipo médico.'],
+ ['home','After the baby comes','Después del parto','I check in on how you are healing, feeding and settling in.','Veo cómo te estás recuperando, cómo va la alimentación y cómo se adaptan.']
+];
+document.getElementById('what').innerHTML = what.map(w => '<div class="card">'+ico[w[0]]+'<h3><span lang="en">'+w[1]+'</span><span lang="es">'+w[2]+'</span></h3><p><span lang="en">'+w[3]+'</span><span lang="es">'+w[4]+'</span></p></div>').join('');
+
+const steps = [
+ ['We meet','Nos conocemos','We talk about your pregnancy and what you want for your birth. It\'s free.','Platicamos de tu embarazo y de lo que quieres para tu parto. Es gratis.'],
+ ['We get ready','Nos preparamos','I visit you at home. We practice comfort moves and write your birth plan.','Te visito en casa. Practicamos técnicas para el dolor y escribimos tu plan de parto.'],
+ ['Baby day','El día del parto','When labor starts, you call me and I come. I stay until your baby is here.','Cuando empieza el trabajo de parto, me llamas y voy. Me quedo hasta que nace tu bebé.'],
+ ['After birth','Después del parto','I visit to see how you and the baby are doing.','Te visito para ver cómo están tú y tu bebé.']
+];
+document.getElementById('steps').innerHTML = steps.map((s,i) => '<div class="step"><div class="n">'+(i+1)+'</div><h3><span lang="en">'+s[0]+'</span><span lang="es">'+s[1]+'</span></h3><p><span lang="en">'+s[2]+'</span><span lang="es">'+s[3]+'</span></p></div>').join('');
+
+const bEn = document.getElementById('b-en'), bEs = document.getElementById('b-es');
+function setLang(l){
+ document.body.dataset.lang = l;
+ document.documentElement.lang = l;
+ bEn.setAttribute('aria-pressed', l === 'en');
+ bEs.setAttribute('aria-pressed', l === 'es');
+ try{ localStorage.setItem('esme-lang', l); }catch(e){}
+}
+bEn.addEventListener('click', () => setLang('en'));
+bEs.addEventListener('click', () => setLang('es'));
+let start = 'en';
+try{ start = localStorage.getItem('esme-lang') || ((navigator.language||'').startsWith('es') ? 'es' : 'en'); }catch(e){}
+setLang(start);
+}
+</script>
+</body>
+</html>
