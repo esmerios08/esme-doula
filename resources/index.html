@@ -1,0 +1,220 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Local Resources | Esme R. Doula</title>
+<meta name="description" content="Local pregnancy, birth and postpartum resources in Marion, Polk and Yamhill counties, Oregon, in English and Spanish.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Allura&family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Josefin+Sans:wght@400;600&display=swap">
+<style>
+:root{color-scheme:light;
+--terra:#A46447;--almond:#CEB59E;--umber:#4C362D;--sage:#88937B;--linen:#E8E1D5;
+--cream:#F4EFE7;--terra-deep:#87513A;--soft:#65503F;--ink:#3A2922;--line:#D6C9B6;
+}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:80px;background:var(--linen)}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+body{margin:0;background:var(--linen);color:var(--ink);font:500 20px/1.6 'Cormorant Garamond',Georgia,serif;overflow-x:clip}
+body[data-lang=en] [lang=es],body[data-lang=es] [lang=en]{display:none}
+h1,h2,h3{margin:0;font-family:'Cormorant Garamond',Georgia,serif;font-weight:500;color:var(--umber);line-height:1.12}
+h1{font-size:clamp(40px,5.2vw,62px);text-wrap:balance}
+h2{font-size:clamp(34px,4vw,48px);text-wrap:balance;margin-bottom:14px}
+h3{font-size:24px;font-weight:600}
+em{font-style:italic;color:var(--terra)}
+.caps{font:600 14px/1.4 'Cormorant Garamond',Georgia,serif;letter-spacing:.3em;text-transform:uppercase;color:var(--terra-deep);margin:0 0 14px}
+p{margin:0 0 14px;max-width:62ch}
+a{color:inherit}
+.band{padding-block:clamp(48px,6vw,92px);padding-inline:max(5vw,18px)}
+.wrap{max-width:1120px;margin-inline:auto}
+.center{text-align:center}.center p{margin-inline:auto}
+.wave{line-height:0;display:block}
+.wave svg{display:block;width:100%;height:clamp(28px,4vw,60px)}
+button:focus-visible,a:focus-visible{outline:2px solid var(--terra);outline-offset:3px}
+
+/* logo */
+.logo{display:flex;align-items:center;gap:var(--g,18px);text-decoration:none}
+.logo svg{width:var(--s,44px);height:var(--s,44px);flex:none}
+.logo .bar{width:1.5px;align-self:stretch;background:var(--almond)}
+.logo .nm{display:flex;flex-direction:column;align-items:center;line-height:1}
+.logo .es{font-family:'Josefin Sans',sans-serif;font-size:var(--f,22px);letter-spacing:.02em;color:var(--umber)}
+.logo .dl{font-family:Allura,cursive;font-size:calc(var(--f,22px)*1.1);color:var(--terra);-webkit-text-stroke:calc(var(--f,22px)*.02) var(--terra);line-height:.9}
+.logo .bp{font:600 calc(var(--f,22px)*.17)/1.4 'Josefin Sans',sans-serif;letter-spacing:.22em;text-transform:uppercase;color:var(--soft);margin-top:4px}
+
+/* nav */
+header{position:sticky;top:0;z-index:5;background:rgba(232,225,213,.95);backdrop-filter:blur(6px);border-bottom:1px solid var(--line)}
+header .wrap{display:flex;align-items:center;gap:18px;padding:10px max(5vw,18px);flex-wrap:wrap}
+header .logo{--s:38px;--f:19px;--g:10px}
+header .logo .bar,header .logo .bp{display:none}
+nav{display:flex;gap:26px;margin-left:auto;flex-wrap:wrap}
+nav a{text-decoration:none;font:600 13px 'Cormorant Garamond',serif;letter-spacing:.22em;text-transform:uppercase;color:var(--soft)}
+nav a:hover{color:var(--terra)}
+.lang{display:flex;border:1px solid var(--umber);border-radius:999px;overflow:hidden}
+.lang button{font:600 14px 'Cormorant Garamond',serif;letter-spacing:.12em;border:0;background:transparent;color:var(--umber);min-width:50px;min-height:42px;cursor:pointer}
+.lang button[aria-pressed=true]{background:var(--umber);color:var(--linen)}
+@media(max-width:780px){nav{display:none}.lang{margin-left:auto}}
+
+/* buttons */
+.cta{display:flex;gap:12px;flex-wrap:wrap}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:50px;padding:0 28px;border-radius:999px;font:600 14px 'Cormorant Garamond',serif;letter-spacing:.22em;text-transform:uppercase;text-decoration:none;border:1px solid var(--terra)}
+.btn.main{background:var(--terra);color:#FFFDF9}
+.btn.main:hover{background:#8E5339;border-color:#8E5339}
+.btn.line{color:var(--terra-deep);border-color:var(--terra-deep);background:transparent}
+.btn.line:hover{background:var(--cream)}
+
+/* hero */
+.hero{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,.9fr);gap:clamp(28px,5vw,72px);align-items:center}
+.hero h1 .hi{display:block;font-style:italic;color:var(--terra);font-size:1.15em;margin-bottom:4px}
+.hero p.lead{font-size:22px;color:var(--soft);margin:20px 0 28px}
+.facts{margin:26px 0 0;font:600 13px/1.6 'Cormorant Garamond',serif;letter-spacing:.24em;text-transform:uppercase;color:var(--umber)}
+.facts .dot{color:var(--terra);margin:0 .6em}
+.frame{position:relative;justify-self:center;width:100%;max-width:380px}
+.frame .sprig{position:absolute;width:62%;right:-18%;bottom:-6%;opacity:.9;pointer-events:none}
+.frame .ring{position:absolute;inset:-14px;border:1px solid var(--terra);border-radius:48% 52% 46% 54% / 58% 60% 40% 42%;pointer-events:none}
+.photo{display:block;width:100%;height:auto;aspect-ratio:4/5;object-fit:cover;border-radius:48% 52% 46% 54% / 58% 60% 40% 42%}
+@media(max-width:800px){.hero{grid-template-columns:1fr}.frame{max-width:280px;order:-1;margin-bottom:12px}}
+
+/* about */
+.about{background:var(--cream)}
+.about .wrap{max-width:780px}
+.about h2 em{font-size:1.05em}
+.creds{list-style:none;padding:0;margin:30px 0 0;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,320px),1fr));column-gap:36px;text-align:left}
+.creds li{padding:14px 0 14px 34px;border-top:1px solid var(--line);font-size:18px;color:var(--soft);position:relative}
+.creds li svg{position:absolute;left:0;top:16px;width:22px;height:22px}
+.creds b{display:block;color:var(--umber);font-weight:600;font-size:19px}
+
+/* sage band */
+.sageband{background:var(--sage)}
+.sageband h2,.sageband .sub{color:#FFFDF9}
+.sageband .caps{color:#2E201A}
+.sageband .sub{font-style:italic;font-size:24px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:18px;margin-top:32px;text-align:left}
+.card{background:var(--cream);border-radius:22px;padding:26px 26px 22px}
+.card svg{width:40px;height:40px;margin-bottom:12px}
+.card p{font-size:18px;color:var(--soft);margin:6px 0 0}
+.note{font-size:20px;font-style:italic;color:#2E201A;margin-top:26px}
+
+/* umber band */
+.dark{background:var(--umber);color:var(--linen)}
+.dark h2,.dark h3{color:var(--linen)}
+.dark .caps{color:var(--almond)}
+.pk{display:grid;grid-template-columns:minmax(0,1.4fr) minmax(0,1fr);gap:22px;margin-top:28px}
+.pack{border:1px solid rgba(206,181,158,.45);border-radius:22px;padding:30px}
+.pack ul{list-style:none;padding:0;margin:14px 0 0}
+.pack li{padding:10px 0 10px 32px;border-bottom:1px solid rgba(206,181,158,.25);position:relative}
+.pack li:last-child{border-bottom:0}
+.pack li::before{content:"";position:absolute;left:2px;top:19px;width:13px;height:13px;border-radius:13px 0;background:var(--almond)}
+.pack p{color:#E2D8CA}
+.ohp-big{display:flex;gap:24px;align-items:flex-start;background:var(--almond);border-radius:22px;padding:clamp(24px,4vw,40px);margin-top:28px}
+.ohp-big svg{flex:none;width:60px;height:60px}
+.dark .ohp-big h3{color:var(--umber);font-size:clamp(34px,4.4vw,52px);margin-bottom:10px}
+.ohp-big p{color:var(--ink);font-size:21px;margin:0 0 8px}
+@media(max-width:560px){.ohp-big{flex-direction:column;gap:14px}}
+@media(max-width:720px){.pk{grid-template-columns:1fr}}
+
+/* steps */
+.steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,220px),1fr));gap:28px;margin-top:34px;text-align:center}
+.step .n{width:64px;height:64px;margin:0 auto 14px;border:1px solid var(--terra);border-radius:50%;display:grid;place-items:center;font:italic 500 30px/1 'Cormorant Garamond',serif;color:var(--terra)}
+.step p{font-size:18px;color:var(--soft);margin:8px auto 0;max-width:28ch}
+
+/* quote */
+.quote{background:var(--almond)}
+.quote blockquote{margin:0 auto;max-width:820px;text-align:center}
+.quote blockquote p{font:italic 500 clamp(28px,3.4vw,40px)/1.3 'Cormorant Garamond',serif;color:var(--umber);margin:0 auto 18px;max-width:none}
+.quote cite{font:600 13px 'Cormorant Garamond',serif;letter-spacing:.3em;text-transform:uppercase;font-style:normal;color:var(--umber)}
+
+/* contact + footer */
+.contact{background:var(--terra);color:#FFFDF9}
+.contact h2,.contact .caps{color:#FFFDF9}
+.contact p{color:#FFFDF9}
+.ways{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,240px),1fr));gap:16px;margin-top:28px}
+.way{background:var(--cream);border-radius:22px;padding:20px 22px;color:var(--ink);text-decoration:none;display:block}
+.way span.k{display:block;font:600 12px 'Cormorant Garamond',serif;letter-spacing:.26em;text-transform:uppercase;color:var(--terra-deep)}
+.way span.v{display:block;font-size:22px;font-weight:600;margin-top:6px;overflow-wrap:anywhere;color:var(--umber)}
+footer{background:#95593F;color:#FFFDF9;font-size:16px;border-top:1px solid rgba(255,253,249,.3)}
+footer .wrap{display:flex;gap:16px;align-items:center;justify-content:space-between;flex-wrap:wrap}
+footer .logo{--s:32px;--f:17px;--g:10px}
+footer .logo .es,footer .logo .dl{color:#FFFDF9;-webkit-text-stroke-color:#FFFDF9}
+footer .logo .bar{background:rgba(255,253,249,.5)}
+footer .logo .bp{display:none}
+
+.res-top{background:var(--cream)}
+.res-top .wrap{max-width:900px}
+.alert{background:var(--linen);border:1px solid var(--terra);border-radius:22px;padding:20px 24px;margin:26px 0 0}
+.alert p{margin:4px 0;max-width:none}
+.alert a{font-weight:600;color:var(--terra-deep)}
+.grp{margin-top:44px}
+.grp h2.caps{font-size:15px;border-bottom:1px solid var(--almond);padding-bottom:10px;margin-bottom:6px}
+.rgrid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,330px),1fr));gap:0 36px}
+.res{padding:16px 0;border-bottom:1px solid var(--line)}
+.res h3{font-size:22px}
+.res p{margin:4px 0 0;max-width:none}
+.res .d{font-size:18px;color:var(--soft)}
+.res .ph{font-size:18px;font-weight:600;color:var(--terra-deep)}
+.res .ph a{text-decoration:none;color:var(--terra-deep);white-space:nowrap}
+.res .ph a:hover{text-decoration:underline}
+.res .pl{font-size:16px;font-style:italic;color:var(--soft)}
+.esb{display:inline-block;vertical-align:middle;font:600 11px/1 'Cormorant Garamond',serif;letter-spacing:.2em;text-transform:uppercase;color:#5F6A53;border:1px solid var(--sage);border-radius:999px;padding:5px 9px 4px;background:var(--linen)}
+.checked{margin-top:36px;font-style:italic;color:var(--terra-deep)}
+</style>
+</head>
+<body data-lang="en">
+<header>
+ <div class="wrap">
+  <a class="logo" href="../" aria-label="Esme R. doula"><svg viewBox="0 0 96 96" fill="none" aria-hidden="true"><g stroke-linecap="round" stroke-linejoin="round" stroke-width="4"><path d="M48 84 L48 20" stroke="#88937B"/><path d="M48 62 C36 60 28 50 28 38 C40 40 48 50 48 62Z" stroke="#88937B"/><path d="M48 46 C60 44 68 34 68 22 C56 24 48 34 48 46Z" stroke="#A46447"/></g></svg><span class="bar"></span><span class="nm"><span class="es">ESME<span style="margin-left:.22em">R.</span></span><span class="dl">doula</span><span class="bp">Birth · Parto</span></span></a>
+  <nav aria-label="Sections">
+   <a href="../#about"><span lang="en">About</span><span lang="es">Sobre mí</span></a>
+   <a href="../#packages"><span lang="en">Services</span><span lang="es">Servicios</span></a>
+   <a href="./" aria-current="page"><span lang="en">Resources</span><span lang="es">Recursos</span></a>
+   <a href="../#contact"><span lang="en">Contact</span><span lang="es">Contacto</span></a>
+  </nav>
+  <div class="lang" role="group" aria-label="Language / Idioma">
+   <button id="b-en" type="button" aria-pressed="true">EN</button>
+   <button id="b-es" type="button" aria-pressed="false">ES</button>
+  </div>
+ </div>
+</header>
+<main>
+<section class="band res-top">
+ <div class="wrap">
+  <p class="caps"><span lang="en">Marion, Polk &amp; Yamhill counties</span><span lang="es">Condados de Marion, Polk y Yamhill</span></p>
+  <h1><span lang="en">Local</span><span lang="es">Recursos</span> <em><span lang="en">resources</span><span lang="es">locales</span></em></h1>
+  <p style="margin-top:16px"><span lang="en">Trusted places for care and support around pregnancy, birth and your baby&#x27;s first months. If you need help calling or signing up, reach out and I&#x27;ll help.</span><span lang="es">Lugares de confianza para cuidado y apoyo durante el embarazo, el parto y los primeros meses de su bebé. Si necesita ayuda para llamar o inscribirse, escríbame y le ayudo.</span></p>
+  <div class="alert">
+   <p class="caps" style="margin:0 0 6px"><span lang="en">In an emergency</span><span lang="es">En una emergencia</span></p>
+   <p><span lang="en">Call </span><span lang="es">Llame al </span><a href="tel:911">911</a><span lang="en"> for an emergency for you or your baby.</span><span lang="es"> en una emergencia para usted o su bebé.</span></p>
+   <p><span lang="en">For a mental health crisis, call or text <a href="tel:988">988</a>, any time.</span><span lang="es">En una crisis de salud mental, llame al <a href="tel:988">988</a> y marque 2, o mande el texto AYUDA al 988, a cualquier hora.</span></p>
+  </div>
+  <div class="cta" style="margin-top:24px"><a class="btn line" href="resource-list.pdf" download><span lang="en">Printable list (PDF)</span><span lang="es">Lista para imprimir (PDF)</span></a></div>
+  <p style="margin-top:22px;font-size:17px;font-style:italic;color:var(--soft)"><span class="esb">Español</span> <span lang="en">marks places that offer help in Spanish.</span><span lang="es">indica lugares que ofrecen ayuda en español.</span></p>
+  <section class="grp"><h2 class="caps"><span lang="en">Hospitals with birth centers</span><span lang="es">Hospitales con centro de parto</span></h2><div class="rgrid"><article class="res"><h3>Salem Health, Salem Hospital Family Birth Center </h3><p class="d"><span lang="en">Labor and delivery, birth classes and tours. Free interpreters by phone.</span><span lang="es">Trabajo de parto y parto, clases y visitas. Intérpretes gratis por teléfono.</span></p><p class="ph"><span lang="en">Labor &amp; delivery <a href="tel:+15038143571">503-814-3571</a>  ·  Classes &amp; tours <a href="tel:+15038142432">503-814-2432</a>  ·  Interpreters <a href="tel:+15038143850">503-814-3850</a></span><span lang="es">Trabajo de parto <a href="tel:+15038143571">503-814-3571</a>  ·  Clases y visitas <a href="tel:+15038142432">503-814-2432</a>  ·  Intérpretes <a href="tel:+15038143850">503-814-3850</a></span></p><p class="pl">Building D, Salem · <a href="https://salemhealth.org" target="_blank" rel="noopener">salemhealth.org</a></p></article><article class="res"><h3>Santiam Family Birth Center </h3><p class="d"><span lang="en">Birth center at Santiam Hospital, now part of Salem Health.</span><span lang="es">Centro de parto del Hospital Santiam, ahora parte de Salem Health.</span></p><p class="ph"><span lang="en"><a href="tel:+15037699200">503-769-9200</a></span><span lang="es"><a href="tel:+15037699200">503-769-9200</a></span></p><p class="pl">1401 N 10th Ave, Stayton · <a href="https://santiamhospital.org" target="_blank" rel="noopener">santiamhospital.org</a></p></article><article class="res"><h3>Legacy Silverton Medical Center Family Birth Center </h3><p class="d"><span lang="en">Birth center and emergency care in Silverton.</span><span lang="es">Centro de parto y emergencias en Silverton.</span></p><p class="ph"><span lang="en">Main line <a href="tel:+15038731500">503-873-1500</a></span><span lang="es">Línea principal <a href="tel:+15038731500">503-873-1500</a></span></p><p class="pl">342 Fairview St, Silverton · <a href="https://legacyhealth.org" target="_blank" rel="noopener">legacyhealth.org</a></p></article><article class="res"><h3>Willamette Valley Medical Center Family Birthing Center </h3><p class="d"><span lang="en">Labor and delivery in McMinnville. Call to set up a tour.</span><span lang="es">Trabajo de parto y parto en McMinnville. Llame para hacer una visita.</span></p><p class="ph"><span lang="en">Labor &amp; delivery <a href="tel:+15039226991">503-922-6991</a>  ·  Tours <a href="tel:+15034356400">503-435-6400</a></span><span lang="es">Trabajo de parto <a href="tel:+15039226991">503-922-6991</a>  ·  Visitas <a href="tel:+15034356400">503-435-6400</a></span></p><p class="pl">2700 SE Stratus Ave, McMinnville · <a href="https://willamettevalleymedical.com" target="_blank" rel="noopener">willamettevalleymedical.com</a></p></article><article class="res"><h3>Providence Newberg Birth Center </h3><p class="d"><span lang="en">Labor and delivery in Newberg, with birth classes.</span><span lang="es">Trabajo de parto y parto en Newberg, con clases de parto.</span></p><p class="ph"><span lang="en">Birth center <a href="tel:+15035371758">503-537-1758</a>  ·  Classes <a href="tel:+15032165641">503-216-5641</a></span><span lang="es">Centro de parto <a href="tel:+15035371758">503-537-1758</a>  ·  Clases <a href="tel:+15032165641">503-216-5641</a></span></p><p class="pl">1001 Providence Dr, Newberg · <a href="https://providence.org" target="_blank" rel="noopener">providence.org</a></p></article></div></section><section class="grp"><h2 class="caps"><span lang="en">Prenatal care and midwives</span><span lang="es">Cuidado prenatal y parteras</span></h2><div class="rgrid"><article class="res"><h3>Salud Medical Center <span class="esb">Español</span></h3><p class="d"><span lang="en">Prenatal, postpartum and family care. Spanish-speaking providers. WIC on site.</span><span lang="es">Cuidado prenatal, posparto y familiar. Proveedores que hablan español. WIC en la clínica.</span></p><p class="ph"><span lang="en"><a href="tel:+15039822000">503-982-2000</a> (call or text)  ·  WIC <a href="tel:+15039822006">503-982-2006</a></span><span lang="es"><a href="tel:+15039822000">503-982-2000</a> (llamada o texto)  ·  WIC <a href="tel:+15039822006">503-982-2006</a></span></p><p class="pl">1175 Mt Hood Ave, Woodburn · <a href="https://yvfwc.com" target="_blank" rel="noopener">yvfwc.com</a></p></article><article class="res"><h3>Salem Health Midwives and OB/GYN </h3><p class="d"><span lang="en">Certified nurse midwives and OB/GYN care for pregnancy and birth.</span><span lang="es">Parteras certificadas y ginecología para el embarazo y el parto.</span></p><p class="ph"><span lang="en"><a href="tel:+15038144480">503-814-4480</a></span><span lang="es"><a href="tel:+15038144480">503-814-4480</a></span></p><p class="pl">Salem · <a href="https://salemhealth.org" target="_blank" rel="noopener">salemhealth.org</a></p></article></div></section><section class="grp"><h2 class="caps"><span lang="en">Feeding and lactation help</span><span lang="es">Ayuda con la lactancia</span></h2><div class="rgrid"><article class="res"><h3><span lang="en">Salem Health lactation consultants</span><span lang="es">Consultoras de lactancia de Salem Health</span> </h3><p class="d"><span lang="en">One-on-one help with breastfeeding. There is a fee, and some insurance covers it.</span><span lang="es">Ayuda individual con la lactancia. Tiene costo y algunos seguros lo cubren.</span></p><p class="ph"><span lang="en"><a href="tel:+15038144539">503-814-4539</a></span><span lang="es"><a href="tel:+15038144539">503-814-4539</a></span></p><p class="pl">Salem · <a href="https://salemhealth.org" target="_blank" rel="noopener">salemhealth.org</a></p></article><article class="res"><h3><span lang="en">Salem Health breastfeeding support group</span><span lang="es">Grupo de apoyo a la lactancia de Salem Health</span> </h3><p class="d"><span lang="en">Free group for any parent, wherever you gave birth. Mon, Wed and Fri, 1 to 2:30 PM.</span><span lang="es">Grupo gratis para cualquier mamá, sin importar dónde dio a luz. Lunes, miércoles y viernes, 1 a 2:30 PM.</span></p><p class="ph"><span lang="en">No appointment needed</span><span lang="es">No necesita cita</span></p><p class="pl">939 Oak St SE, Building D, Salem</p></article><article class="res"><h3>La Leche League <span class="esb">Español</span></h3><p class="d"><span lang="en">Free breastfeeding support groups, in person and online. Some groups meet in Spanish.</span><span lang="es">Grupos gratis de apoyo a la lactancia, en persona y en línea. Algunos grupos son en español.</span></p><p class="ph"><span lang="en">Find a group online</span><span lang="es">Busque un grupo en línea</span></p><p class="pl"><a href="https://lllusa.org/locator" target="_blank" rel="noopener">lllusa.org/locator</a></p></article></div></section><section class="grp"><h2 class="caps"><span lang="en">WIC: food and feeding support</span><span lang="es">WIC: comida y apoyo para alimentar a su bebé</span></h2><div class="rgrid"><article class="res"><h3><span lang="en">Marion County WIC</span><span lang="es">WIC del condado de Marion</span> </h3><p class="d"><span lang="en">Healthy food, breastfeeding help and nutrition support. Offices in Salem, Woodburn, Silverton and Sublimity.</span><span lang="es">Comida saludable, ayuda con la lactancia y nutrición. Oficinas en Salem, Woodburn, Silverton y Sublimity.</span></p><p class="ph"><span lang="en"><a href="tel:+15035885057">503-588-5057</a> (call or text)</span><span lang="es"><a href="tel:+15035885057">503-588-5057</a> (llamada o texto)</span></p><p class="pl"><a href="https://co.marion.or.us" target="_blank" rel="noopener">co.marion.or.us</a></p></article><article class="res"><h3><span lang="en">Polk County WIC</span><span lang="es">WIC del condado de Polk</span> </h3><p class="d"><span lang="en">WIC for families in Polk County.</span><span lang="es">WIC para familias del condado de Polk.</span></p><p class="ph"><span lang="en"><a href="tel:+15036238175">503-623-8175</a> (call or text)</span><span lang="es"><a href="tel:+15036238175">503-623-8175</a> (llamada o texto)</span></p><p class="pl"><a href="https://polkcountyor.gov" target="_blank" rel="noopener">polkcountyor.gov</a></p></article><article class="res"><h3><span lang="en">Yamhill County WIC</span><span lang="es">WIC del condado de Yamhill</span> </h3><p class="d"><span lang="en">WIC offices in McMinnville and Newberg.</span><span lang="es">Oficinas de WIC en McMinnville y Newberg.</span></p><p class="ph"><span lang="en">McMinnville <a href="tel:+15034346740">503-434-6740</a>  ·  Newberg <a href="tel:+15035388779">503-538-8779</a></span><span lang="es">McMinnville <a href="tel:+15034346740">503-434-6740</a>  ·  Newberg <a href="tel:+15035388779">503-538-8779</a></span></p><p class="pl"><a href="https://yvfwc.com" target="_blank" rel="noopener">yvfwc.com</a></p></article></div></section><section class="grp"><h2 class="caps"><span lang="en">Health coverage</span><span lang="es">Seguro médico</span></h2><div class="rgrid"><article class="res"><h3>Oregon Health Plan (OHP) <span class="esb">Español</span></h3><p class="d"><span lang="en">Free health coverage, including pregnancy and baby care. Apply online or by phone. Free local help with applying.</span><span lang="es">Seguro médico gratis, incluso para el embarazo y el bebé. Aplique en línea o por teléfono. Hay ayuda local gratis para aplicar.</span></p><p class="ph"><span lang="en"><a href="tel:+18006999075">1-800-699-9075</a> (TTY 711)  ·  Spanish line <a href="tel:+18007439182">800-743-9182</a></span><span lang="es"><a href="tel:+18006999075">1-800-699-9075</a> (TTY 711)  ·  Línea en español <a href="tel:+18007439182">800-743-9182</a></span></p><p class="pl"><a href="https://one.oregon.gov" target="_blank" rel="noopener">ONE.Oregon.gov</a> · <a href="https://healthcare.oregon.gov" target="_blank" rel="noopener">healthcare.oregon.gov</a></p></article></div></section><section class="grp"><h2 class="caps"><span lang="en">Free nurse home visits</span><span lang="es">Visitas de enfermeras gratis en casa</span></h2><div class="rgrid"><article class="res"><h3>Marion County Early Childhood Nursing <span class="esb">Español</span></h3><p class="d"><span lang="en">Free home visits from a nurse during pregnancy and after baby comes. Spanish-speaking staff.</span><span lang="es">Visitas gratis de una enfermera durante el embarazo y después del parto. Personal que habla español.</span></p><p class="ph"><span lang="en"><a href="tel:+15033733781">503-373-3781</a></span><span lang="es"><a href="tel:+15033733781">503-373-3781</a></span></p><p class="pl"><a href="https://co.marion.or.us" target="_blank" rel="noopener">co.marion.or.us</a></p></article><article class="res"><h3>Polk County Babies First! <span class="esb">Español</span></h3><p class="d"><span lang="en">Nurse home visits for pregnant families and children up to age 5. Sign up with the online form, in English or Spanish.</span><span lang="es">Visitas de enfermera para familias embarazadas y niños hasta los 5 años. Inscríbase con el formulario en línea, en inglés o español.</span></p><p class="ph"><span lang="en">Email ph.info@co.polk.or.us</span><span lang="es">Correo ph.info@co.polk.or.us</span></p><p class="pl"><a href="https://co.polk.or.us/ph/home-visitation-programs" target="_blank" rel="noopener">co.polk.or.us/ph/home-visitation-programs</a></p></article><article class="res"><h3>Yamhill County Community Nurse Programs </h3><p class="d"><span lang="en">Family Connects nurse visit for every new baby, plus Nurse-Family Partnership and Babies First!</span><span lang="es">Visita de enfermera Family Connects para cada bebé nuevo, además de Nurse-Family Partnership y Babies First!</span></p><p class="ph"><span lang="en"><a href="tel:+15034347525">503-434-7525</a></span><span lang="es"><a href="tel:+15034347525">503-434-7525</a></span></p><p class="pl"><a href="https://yamhillcounty.gov/601" target="_blank" rel="noopener">yamhillcounty.gov/601</a></p></article></div></section><section class="grp"><h2 class="caps"><span lang="en">Emotional health</span><span lang="es">Salud emocional</span></h2><div class="rgrid"><article class="res"><h3><span lang="en">National Maternal Mental Health Hotline</span><span lang="es">Línea Nacional de Salud Mental Materna</span> <span class="esb">Español</span></h3><p class="d"><span lang="en">Free, private support for pregnant and new moms and families. 24 hours a day.</span><span lang="es">Apoyo gratis y confidencial para mamás embarazadas y nuevas y sus familias. Las 24 horas.</span></p><p class="ph"><span lang="en">Call or text <a href="tel:+18338526262">1-833-852-6262</a></span><span lang="es">Llame o mande texto al <a href="tel:+18338526262">1-833-852-6262</a></span></p><p class="pl"><a href="https://mchb.hrsa.gov" target="_blank" rel="noopener">mchb.hrsa.gov</a></p></article><article class="res"><h3><span lang="en">Postpartum Support International HelpLine</span><span lang="es">Línea de ayuda de Postpartum Support International</span> <span class="esb">Español</span></h3><p class="d"><span lang="en">Support and connection to local help and online groups. Not for emergencies.</span><span lang="es">Apoyo y conexión con ayuda local y grupos en línea. No es para emergencias.</span></p><p class="ph"><span lang="en"><a href="tel:+18009444773">1-800-944-4773</a>  ·  Text &quot;Help&quot; to <a href="tel:+18009444773">800-944-4773</a>  ·  Spanish text <a href="tel:+19712037773">971-203-7773</a></span><span lang="es"><a href="tel:+18009444773">1-800-944-4773</a>, marque 1 para español  ·  Texto en español al <a href="tel:+19712037773">971-203-7773</a></span></p><p class="pl"><a href="https://postpartum.net" target="_blank" rel="noopener">postpartum.net</a></p></article><article class="res"><h3><span lang="en">County crisis lines</span><span lang="es">Líneas de crisis del condado</span> </h3><p class="d"><span lang="en">Mental health crisis help in your county.</span><span lang="es">Ayuda en crisis de salud mental en su condado.</span></p><p class="ph"><span lang="en">Marion <a href="tel:+15035854949">503-585-4949</a> (24/7)  ·  Polk <a href="tel:+15036239289">503-623-9289</a>, press 1  ·  Yamhill <a href="tel:+18448428200">1-844-842-8200</a></span><span lang="es">Marion <a href="tel:+15035854949">503-585-4949</a> (24/7)  ·  Polk <a href="tel:+15036239289">503-623-9289</a>, marque 1  ·  Yamhill <a href="tel:+18448428200">1-844-842-8200</a></span></p></article></div></section><section class="grp"><h2 class="caps"><span lang="en">Car seats</span><span lang="es">Sillas para el carro</span></h2><div class="rgrid"><article class="res"><h3><span lang="en">Bambinos Oregon car seat checks</span><span lang="es">Revisión de sillas de Bambinos Oregon</span> </h3><p class="d"><span lang="en">Car seat installation checks by appointment. Bring your child and your car.</span><span lang="es">Revisión de instalación de sillas con cita. Traiga a su niño y su carro.</span></p><p class="ph"><span lang="en"><a href="tel:+15036234618">503-623-4618</a></span><span lang="es"><a href="tel:+15036234618">503-623-4618</a></span></p><p class="pl">322 Main St, Suite 200, Dallas</p></article><article class="res"><h3><span lang="en">Keizer Fire car seat program</span><span lang="es">Programa de sillas de Keizer Fire</span> <span class="esb">Español</span></h3><p class="d"><span lang="en">Car seat checks in Keizer and Stayton. Low-cost seats for families on WIC, SNAP or TANF.</span><span lang="es">Revisión de sillas en Keizer y Stayton. Sillas a bajo costo para familias con WIC, SNAP o TANF.</span></p><p class="ph"><span lang="en"><a href="tel:+19717070472">971-707-0472</a></span><span lang="es"><a href="tel:+19717070472">971-707-0472</a></span></p><p class="pl"><span lang="en">Book at </span><span lang="es">Reserve en </span><a href="https://parentinghub.org" target="_blank" rel="noopener">parentinghub.org</a></p></article></div></section><section class="grp"><h2 class="caps"><span lang="en">Diapers and everyday help</span><span lang="es">Pañales y ayuda diaria</span></h2><div class="rgrid"><article class="res"><h3><span lang="en">A Family Place diaper and clothing bank</span><span lang="es">Banco de pañales y ropa de A Family Place</span> </h3><p class="d"><span lang="en">Diapers and kids clothing, Thursdays 10 AM to noon in McMinnville, Newberg and Willamina. Parenting support too.</span><span lang="es">Pañales y ropa de niños, los jueves de 10 AM a mediodía en McMinnville, Newberg y Willamina. También apoyo para padres.</span></p><p class="ph"><span lang="en"><a href="tel:+15034724020">503-472-4020</a></span><span lang="es"><a href="tel:+15034724020">503-472-4020</a></span></p><p class="pl">125 SE Cowls St, McMinnville · <a href="https://lcsnw.org" target="_blank" rel="noopener">lcsnw.org</a></p></article><article class="res"><h3>211info <span class="esb">Español</span></h3><p class="d"><span lang="en">Help finding food, diapers, housing, child care and more.</span><span lang="es">Ayuda para encontrar comida, pañales, vivienda, cuidado de niños y más.</span></p><p class="ph"><span lang="en">Dial 211 or <a href="tel:+18666986155">866-698-6155</a>  ·  Text your zip code to 898211</span><span lang="es">Marque 211 o <a href="tel:+18666986155">866-698-6155</a>  ·  Mande su código postal al 898211</span></p><p class="pl"><a href="https://211info.org" target="_blank" rel="noopener">211info.org</a></p></article></div></section>
+  <p class="checked"><span lang="en">Listings checked December 28, 2026. Programs change, so call ahead.</span><span lang="es">Información revisada el 28 de diciembre de 2026. Los programas cambian, así que llame antes de ir.</span></p>
+ </div>
+</section>
+</main>
+<footer class="band" style="padding-block:26px">
+ <div class="wrap">
+  <div class="logo"><svg viewBox="0 0 96 96" fill="none" aria-hidden="true"><g stroke-linecap="round" stroke-linejoin="round" stroke-width="4"><path d="M48 84 L48 20" stroke="#FFFDF9"/><path d="M48 62 C36 60 28 50 28 38 C40 40 48 50 48 62Z" stroke="#FFFDF9"/><path d="M48 46 C60 44 68 34 68 22 C56 24 48 34 48 46Z" stroke="#CEB59E"/></g></svg><span class="bar"></span><span class="nm"><span class="es">ESME<span style="margin-left:.22em">R.</span></span><span class="dl">doula</span><span class="bp">Birth · Parto</span></span></div>
+  <span>Esme R. Doula · esmerios.doula@gmail.com · (503) 891-0200</span>
+ </div>
+</footer>
+<script>
+{
+const bEn = document.getElementById('b-en'), bEs = document.getElementById('b-es');
+function setLang(l){
+ document.body.dataset.lang = l;
+ document.documentElement.lang = l;
+ bEn.setAttribute('aria-pressed', l === 'en');
+ bEs.setAttribute('aria-pressed', l === 'es');
+ try{ localStorage.setItem('esme-lang', l); }catch(e){}
+}
+bEn.addEventListener('click', () => setLang('en'));
+bEs.addEventListener('click', () => setLang('es'));
+let start = 'en';
+try{ start = localStorage.getItem('esme-lang') || ((navigator.language||'').startsWith('es') ? 'es' : 'en'); }catch(e){}
+setLang(start);
+}
+</script>
+</body>
+</html>
