@@ -114,6 +114,11 @@ footer{background:#fff;color:var(--soft);font-size:14px;border-top:1px solid var
 footer .wrap{display:flex;gap:16px;align-items:center;justify-content:space-between;flex-wrap:wrap}
 footer .logo{--s:30px;--f:16px;--g:10px}
 footer .logo .bp{display:none}
+.ohp-big{display:flex;gap:24px;align-items:flex-start;background:var(--sage);color:#fff;border-radius:18px;padding:clamp(24px,4vw,40px);margin-top:28px}
+.ohp-big svg{flex:none;width:56px;height:56px}
+.ohp-big h3{color:#fff;font-size:clamp(30px,4.2vw,46px);line-height:1.15;margin:0 0 10px}
+.ohp-big p{color:#fff;font-size:19px;margin:0 0 8px}
+@media(max-width:560px){.ohp-big{flex-direction:column;gap:14px}}
 </style>
 </head>
 <body data-lang="en">
@@ -139,7 +144,7 @@ footer .logo .bp{display:none}
  <div class="wrap hero">
   <div>
    <h1><span lang="en">Hi, I'm Esme. I'm a birth doula, and I speak English and Spanish.</span><span lang="es">Hola, soy Esme. Soy doula de parto y hablo español e inglés.</span></h1>
-   <p class="lead"><span lang="en">I help families in Marion, Polk and Yamhill counties get ready for birth, and I stay with you through labor and the first weeks home.</span><span lang="es">Ayudo a familias de los condados de Marion, Polk y Yamhill a prepararse para el parto, y te acompaño en el trabajo de parto y en las primeras semanas en casa.</span></p>
+   <p class="lead"><span lang="en">I help families in Marion, Polk and Yamhill counties get ready for birth, and I support you through labor and the first weeks home.</span><span lang="es">Ayudo a familias de los condados de Marion, Polk y Yamhill a prepararse para el parto, y te acompaño en el trabajo de parto y en las primeras semanas en casa.</span></p>
    <div class="cta">
     <a class="btn main" href="#contact"><span lang="en">Book a free consult</span><span lang="es">Agenda una consulta gratis</span></a>
     <a class="btn line" href="#packages"><span lang="en">What's included</span><span lang="es">Qué incluye</span></a>
@@ -196,21 +201,25 @@ footer .logo .bp{display:none}
     <h3><span lang="en">Birth support</span><span lang="es">Acompañamiento de parto</span></h3>
     <ul>
      <li><span lang="en">A free first visit to get to know each other</span><span lang="es">Una primera visita gratis para conocernos</span></li>
-     <li><span lang="en">Prenatal visits at your home</span><span lang="es">Visitas prenatales en tu casa</span></li>
+     <li><span lang="en">Prenatal visits at your home or in a public place</span><span lang="es">Visitas prenatales en tu casa o en un lugar público</span></li>
      <li><span lang="en">Help writing your birth plan</span><span lang="es">Ayuda para escribir tu plan de parto</span></li>
      <li><span lang="en">I'm on call for you as your due date gets close</span><span lang="es">Estoy disponible para ti cuando se acerca tu fecha</span></li>
-     <li><span lang="en">I stay with you through labor and birth</span><span lang="es">Me quedo contigo durante el trabajo de parto y el parto</span></li>
-     <li><span lang="en">Visits after the baby comes</span><span lang="es">Visitas después de que nace tu bebé</span></li>
+     <li><span lang="en">Support during labor and birth</span><span lang="es">Apoyo durante el trabajo de parto y el parto</span></li>
+     <li><span lang="en">Two postpartum visits right after birth</span><span lang="es">Dos visitas de posparto justo después del parto</span></li>
     </ul>
    </div>
    <div class="pack">
     <h3><span lang="en">Need more help?</span><span lang="es">¿Necesitas más apoyo?</span></h3>
-    <p style="margin-top:12px"><span lang="en">Some families want extra visits before or after birth. Tell me what you need, and we'll plan it together.</span><span lang="es">Algunas familias quieren visitas extra antes o después del parto. Dime lo que necesitas y lo planeamos juntas.</span></p>
+    <p style="margin-top:12px"><span lang="en">Four more postpartum visits are available if you need them. Tell me how you're doing, and we'll plan them together.</span><span lang="es">Hay cuatro visitas más de posparto disponibles si las necesitas. Dime cómo estás y las planeamos juntas.</span></p>
    </div>
   </div>
-  <div class="cover">
-   <svg viewBox="0 0 32 32" fill="none" aria-hidden="true"><path d="M16 3 L27 7 V15 C27 22 22 27 16 29 C10 27 5 22 5 15 V7Z" stroke="var(--sage)" stroke-width="2.4" stroke-linejoin="round"/><path d="M11 16 L15 20 L22 12" stroke="var(--olive)" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg>
-   <p style="margin:0"><span lang="en">Have OHP or other insurance? Ask me if your plan covers doula care.</span><span lang="es">¿Tienes OHP u otro seguro? Pregúntame si tu plan cubre los servicios de doula.</span></p>
+  <div class="ohp-big">
+   <svg viewBox="0 0 32 32" fill="none" aria-hidden="true"><path d="M16 3 L27 7 V15 C27 22 22 27 16 29 C10 27 5 22 5 15 V7Z" stroke="#fff" stroke-width="1.8" stroke-linejoin="round"/><path d="M11 16 L15 20 L22 12" stroke="#fff" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
+   <div>
+    <h3><span lang="en">OHP covers doula care</span><span lang="es">OHP cubre los servicios de doula</span></h3>
+    <p><span lang="en">If you have the Oregon Health Plan (OHP), it can cover doula visits before and after birth, and support during labor. Call or text me and I'll help you understand how it works.</span><span lang="es">Si tienes el Plan de Salud de Oregon (OHP), puede cubrir visitas de doula antes y después del parto, y apoyo durante el trabajo de parto. Llámame o mándame un mensaje y te ayudo a entender cómo funciona.</span></p>
+    <p><span lang="en">Have other insurance? Ask me about that too.</span><span lang="es">¿Tienes otro seguro? También pregúntame.</span></p>
+   </div>
   </div>
  </div>
 </section>
@@ -262,9 +271,9 @@ document.getElementById('what').innerHTML = what.map(w => '<div class="card">'+i
 
 const steps = [
  ['We meet','Nos conocemos','We talk about your pregnancy and what you want for your birth. It\'s free.','Platicamos de tu embarazo y de lo que quieres para tu parto. Es gratis.'],
- ['We get ready','Nos preparamos','I visit you at home. We practice comfort moves and write your birth plan.','Te visito en casa. Practicamos técnicas para el dolor y escribimos tu plan de parto.'],
- ['Baby day','El día del parto','When labor starts, you call me and I come. I stay until your baby is here.','Cuando empieza el trabajo de parto, me llamas y voy. Me quedo hasta que nace tu bebé.'],
- ['After birth','Después del parto','I visit to see how you and the baby are doing.','Te visito para ver cómo están tú y tu bebé.']
+ ['We get ready','Nos preparamos','We meet at your home or in a public place, wherever you feel comfortable. We talk about your birth plan and what to expect in labor and birth.','Nos vemos en tu casa o en un lugar público, donde te sientas más cómoda. Hablamos de tu plan de parto y de qué esperar en el trabajo de parto y el parto.'],
+ ['Baby day','El día del parto','When labor starts, you call me and I come to support you. I may come and go during your labor.','Cuando empieza el trabajo de parto, me llamas y voy a apoyarte. Es posible que vaya y venga durante tu trabajo de parto.'],
+ ['After birth','Después del parto','I visit you twice to see how you and the baby are doing. If you need more support, there are four more visits available.','Te visito dos veces para ver cómo están tú y tu bebé. Si necesitas más apoyo, hay cuatro visitas más disponibles.']
 ];
 document.getElementById('steps').innerHTML = steps.map((s,i) => '<div class="step"><div class="n">'+(i+1)+'</div><h3><span lang="en">'+s[0]+'</span><span lang="es">'+s[1]+'</span></h3><p><span lang="en">'+s[2]+'</span><span lang="es">'+s[3]+'</span></p></div>').join('');
 
